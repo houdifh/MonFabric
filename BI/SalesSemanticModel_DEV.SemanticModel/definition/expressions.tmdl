@@ -1,0 +1,11 @@
+expression 'DirectLake - SalesLakehouse_DEV' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/0f7d19c4-9aa1-44d9-a842-28b836d584d8/1b9f50b2-ae08-4573-8ec6-4a4c7309b441", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: 680fda98-d2f6-473e-8e07-4ee8123d3139
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[sales_silver]"}},"objectType":"Table"}]
+

@@ -1,0 +1,22 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "dummy for connection",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "SalesLakehouse_DEV (2)": {
+      "queryId": "945f57e5-9cf7-47ab-87b1-91d278c80bf4",
+      "queryName": "SalesLakehouse_DEV (2)"
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"ce8a57dd-989a-4140-a220-bd168521b1b6\",\"DatasourceId\":\"0e8d2f64-5f8f-4c37-a555-890d75182ed4\"}"
+    }
+  ]
+}
