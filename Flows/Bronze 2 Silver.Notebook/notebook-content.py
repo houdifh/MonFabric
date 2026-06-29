@@ -78,6 +78,7 @@ df_silver_joined.write.format("delta") \
 # CELL ********************
 
 display(df_silver_joined)
+display(df_silver_joined)
 
 # METADATA ********************
 
